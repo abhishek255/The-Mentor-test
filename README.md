@@ -288,4 +288,5 @@ Be respectful and kind.
 ## 🙋 Getting Help
 
 If you have a question, open a [GitHub Discussions](https://github.com/ps06756/The-Mentor/discussions) thread and we'll be happy to help.
+Prod release proof 2026-12-01 (4c8d77b26).
 
